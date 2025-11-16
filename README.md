@@ -246,7 +246,7 @@ Aucune installation nécessaire! Simplement:
 
 ## 📄 Licence
 
-Ce projet est un site vitrine pour démonstration. Tous droits réservés © 2024 Speed Racing Club.
+Ce projet est un site vitrine pour démonstration. Tous droits réservés © 2025 Speed Racing Club.
 
 ---
 
