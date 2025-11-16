@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speed Racing Club - Course Automobile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Russo+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white font-rajdhani">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/90 backdrop-blur-md border-b border-red-600/30">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-red-600 p-2 rounded-lg">
+                        <i class="fas fa-flag-checkered text-2xl"></i>
+                    </div>
+                    <h1 class="text-2xl font-russo text-red-600">SPEED RACING CLUB</h1>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#accueil" class="nav-link hover:text-red-600 transition-colors">Accueil</a>
+                    <a href="#apropos" class="nav-link hover:text-red-600 transition-colors">À Propos</a>
+                    <a href="#galerie" class="nav-link hover:text-red-600 transition-colors">Galerie</a>
+                    <a href="#evenements" class="nav-link hover:text-red-600 transition-colors">Événements</a>
+                    <a href="#pilotes" class="nav-link hover:text-red-600 transition-colors">Pilotes</a>
+                    <a href="#contact" class="nav-link hover:text-red-600 transition-colors">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+                <a href="#accueil" class="block nav-link hover:text-red-600 transition-colors">Accueil</a>
+                <a href="#apropos" class="block nav-link hover:text-red-600 transition-colors">À Propos</a>
+                <a href="#galerie" class="block nav-link hover:text-red-600 transition-colors">Galerie</a>
+                <a href="#evenements" class="block nav-link hover:text-red-600 transition-colors">Événements</a>
+                <a href="#pilotes" class="block nav-link hover:text-red-600 transition-colors">Pilotes</a>
+                <a href="#contact" class="block nav-link hover:text-red-600 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-black via-red-900/20 to-black z-0"></div>
+        <div class="absolute inset-0 hero-bg z-0" style="background-image: url('https://sspark.genspark.ai/cfimages?u1=Ohlx4MkRCSSJp092AuZxojCatP842jOr7wj%2FjZcu3tl2NAiT9NxY5MWwCacn2gCYNIg49ysM%2Fj9Rkkm7iFNA1U8BIT3w3VjQr82MYFVTDobPzJiqgdh7QrTA6VHRtmiIjRrVmNPl5TZvL0vXCbwAzjjoGKXBqW%2BNF4ViurR6rP2n5a6yfFVjtKbp1xoffeCIz3LGDgnoEnltjvbYSvaUMXFVQ3DrhoIJShpCADIqccgX6WE%3D&u2=cfZ2PtqlUW425Cv1&width=2560');"></div>
+        
+        <div class="container mx-auto px-4 z-10 text-center">
+            <h1 class="text-6xl md:text-8xl font-russo mb-6 text-white hero-title">
+                <span class="text-red-600">SPEED</span> RACING CLUB
+            </h1>
+            <p class="text-xl md:text-3xl mb-8 text-gray-300 font-light tracking-wide">
+                Vivez l'adrénaline pure de la course automobile
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all transform hover:scale-105">
+                    <i class="fas fa-user-plus mr-2"></i>REJOIGNEZ-NOUS
+                </a>
+                <a href="#evenements" class="bg-transparent border-2 border-white hover:bg-white hover:text-black text-white px-8 py-4 rounded-lg font-bold text-lg transition-all transform hover:scale-105">
+                    <i class="fas fa-calendar mr-2"></i>NOS ÉVÉNEMENTS
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-3xl text-red-600"></i>
+        </div>
+    </section>
+
+    <!-- À Propos Section -->
+    <section id="apropos" class="py-20 bg-gradient-to-b from-black to-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-russo mb-4">
+                    <span class="text-red-600">QUI</span> SOMMES-NOUS ?
+                </h2>
+                <div class="w-24 h-1 bg-red-600 mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <p class="text-xl leading-relaxed text-gray-300">
+                        Fondé en 2010, le <span class="text-red-600 font-bold">Speed Racing Club</span> est devenu l'une des références majeures dans le monde de la course automobile amateur et professionnelle.
+                    </p>
+                    <p class="text-xl leading-relaxed text-gray-300">
+                        Notre passion pour la vitesse, la précision et l'excellence technique nous pousse à repousser constamment nos limites sur les circuits les plus prestigieux d'Europe.
+                    </p>
+                    
+                    <div class="grid grid-cols-3 gap-6 pt-8">
+                        <div class="text-center">
+                            <div class="text-5xl font-russo text-red-600 mb-2">150+</div>
+                            <div class="text-gray-400">Membres</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-5xl font-russo text-red-600 mb-2">45</div>
+                            <div class="text-gray-400">Courses/An</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-5xl font-russo text-red-600 mb-2">23</div>
+                            <div class="text-gray-400">Victoires</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <img src="https://sspark.genspark.ai/cfimages?u1=kouPaTJo2blzeM39Zx%2BE%2Ft6FqifE4UOOtijqrqD3BZmaeSKFP%2B%2FFLgtLpyx0cZzadolTbM%2B9SaEJMTKaninsKRcy0HV9nU0YouZEA8dTfDgLO%2FJ%2F9cPFOjsbSuVSVVy2w7vi2g%3D%3D&u2=Mq6q1n0HMjcraBGO&width=2560" alt="Course automobile" class="rounded-lg shadow-2xl">
+                    <div class="absolute -bottom-6 -right-6 bg-red-600 p-6 rounded-lg shadow-xl">
+                        <i class="fas fa-trophy text-5xl text-white"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Valeurs -->
+            <div class="grid md:grid-cols-3 gap-8 mt-20">
+                <div class="bg-gray-800 p-8 rounded-lg border border-red-600/30 hover:border-red-600 transition-all transform hover:scale-105">
+                    <div class="bg-red-600 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-bolt text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-red-600">Performance</h3>
+                    <p class="text-gray-400">Excellence technique et recherche constante de la performance maximale</p>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-lg border border-red-600/30 hover:border-red-600 transition-all transform hover:scale-105">
+                    <div class="bg-red-600 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-users text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-red-600">Esprit d'équipe</h3>
+                    <p class="text-gray-400">Un collectif uni par la passion de la course automobile</p>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-lg border border-red-600/30 hover:border-red-600 transition-all transform hover:scale-105">
+                    <div class="bg-red-600 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-red-600">Sécurité</h3>
+                    <p class="text-gray-400">La sécurité de nos pilotes est notre priorité absolue</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Section -->
+    <section id="galerie" class="py-20 bg-black">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-russo mb-4">
+                    <span class="text-red-600">GALERIE</span> PHOTOS
+                </h2>
+                <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-400">Découvrez les moments forts de nos courses</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="gallery-item overflow-hidden rounded-lg relative group">
+                    <img src="https://sspark.genspark.ai/cfimages?u1=PGHj4gZajRreQbKKdlXB2yYtCV2lSlCtgelE1AeJk5jXECSkZWWCK11yGt%2FphCmiDR95JGZOeFWUfbiUNrmrusLcRsGsemophylFgoSq1njMtsvhiWaG&u2=pMLj5wc8D0cmVgce&width=2560" alt="Course 1" class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <p class="text-white font-bold text-lg">Action sur circuit</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item overflow-hidden rounded-lg relative group">
+                    <img src="https://sspark.genspark.ai/cfimages?u1=Ka8oBdAMObMTO7XL3FgKRX3yprkxaupr43rwsWP4J3ORJSH6SiV0IfT%2FtAI72%2BNtReP2pLJ%2B654A5AfYVBIbFDkamwt0ekC0Ct6qQ7JkTahp10T7z6BBlRpagqjtYGD8RPvwC00fiVpcR9m9Dvp9bGJ22i0om3fO4Q4mXdsOvBkfu6wDhCCsKuHclaUOqv8eicY6ch40mAW2y9wUAg0z1pq%2FAV%2BbgLHjH2aCRVlVXlGIP5QQmoo3aFGt&u2=SWBOMJhvM1zXdu5p&width=2560" alt="Course 2" class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <p class="text-white font-bold text-lg">Compétition intense</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item overflow-hidden rounded-lg relative group">
+                    <img src="https://sspark.genspark.ai/cfimages?u1=HgdRXLCJH3AEeemWfjlim3RpB1Xm0AQ%2FjkaXiMnLluqectsti4S76pm8U%2FlmIvNxANm8sCnR0a2DHDPB7tNm6pZbmPS8FnXWSAJ5eOMjYcb4B42OeOpT7PBz3uYMX993kLdxwAbewk6ey%2BQc&u2=f3hakUTK%2BTWpZDFc&width=2560" alt="Course 3" class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <p class="text-white font-bold text-lg">GT3 Competition</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item overflow-hidden rounded-lg relative group">
+                    <img src="https://sspark.genspark.ai/cfimages?u1=aJIBYKpHun3IpPVax%2B7rsgUgRQqwoJ6NdBwAFs4WFRpjyC3fcwu5HiX5bTyJgZViI9AG4QjuAtvHSP3nSdJ0eP9qtrm9Mq63ufDO1xt7JFqexIbjWJuHffVSJoeDjwYumiJuqV5KEAAl%2B6jW6zvNtKJJVeUCG6gK2UHNnUmWvXhPUwwwRPYKNR8FcTJx3V2UJxRptU3nAei3qTGPbZhro6WacIqtedpviQ3GLbs%3D&u2=LdRFQov%2BDKXVXwAr&width=2560" alt="Course 4" class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <p class="text-white font-bold text-lg">Vitesse maximale</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item overflow-hidden rounded-lg relative group">
+                    <img src="https://sspark.genspark.ai/cfimages?u1=uklAshqxVn0VlT7j8mqJ1JYtVnhf540tR1KCEPbuxrRbiUrMTnBvu%2FweR%2FMYmdUPh5hByD%2BcPEtM0dbYpYwHdVHl3tDZ2t4JTzC8WBrPGJAPeD%2BP&u2=D%2BiEz8zErsAB1nGU&width=2560" alt="Circuit" class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <p class="text-white font-bold text-lg">Circuit vue aérienne</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item overflow-hidden rounded-lg relative group">
+                    <img src="https://sspark.genspark.ai/cfimages?u1=GsQJTYMAhNhf7SxJz205VL7585Vb5CSQoLHSph%2F%2BQgEuVMnYL3xOzb1lDrJfdCmHftufN1JE4HQwUBuYw6BZEEY2ugk%2BE7havQeqNioJdZSyvANCoeKxBIDIAgB%2BRdAZOvXKSs5WCD%2BTiDNT52B%2BtraOljEo5Qz783S30Jm28B92bmnpVlRXb1IUxsh6jDO4DeMkneh4zmRizk8XUgV4PA%3D%3D&u2=QeoC5qR7Fmp3qEaP&width=2560" alt="Pit Stop" class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <p class="text-white font-bold text-lg">Pit Stop stratégique</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Événements Section -->
+    <section id="evenements" class="py-20 bg-gradient-to-b from-gray-900 to-black">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-russo mb-4">
+                    <span class="text-red-600">ÉVÉNEMENTS</span> À VENIR
+                </h2>
+                <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-400">Ne manquez pas nos prochaines courses</p>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Événement 1 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border border-red-600/30 hover:border-red-600 transition-all transform hover:scale-105">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <img src="https://sspark.genspark.ai/cfimages?u1=9%2BnDJV0dH7m0B7HQ1Q%2BYTKRrPGFpdHK9PDpSgNW3zRL7PdK5SnfIJksm3bvE5MOipi8eg47vVoKUNx2uFOlbTasBsUkpbRCR%2F8FEh1tYYJqxCv9eH7JZG%2B9g9C5794kZhODYltvw6Gz%2B%2BXuIZNl2VH8rOymAVc%2FTfDd4nmQw0Ktq0Aqb7z8%2BQqFNWRTtL3VFHFdc0hNMHYZtHpw5uM5Kl19MQ36IsQC%2BKx18gM16Y7ab1RgR6azgUYOzbZwtcTJ8RqVExX4KLoqD56IQIbX4cRwD0qB3JGYk9x2wtAf5gVKOZcx1&u2=XSUixj26rYgwTPAF&width=2560" alt="Event 1" class="w-full h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-8">
+                            <div class="flex items-center space-x-4 mb-4">
+                                <div class="bg-red-600 px-4 py-2 rounded-lg">
+                                    <div class="text-2xl font-bold">15</div>
+                                    <div class="text-sm">DÉC</div>
+                                </div>
+                                <div>
+                                    <h3 class="text-3xl font-bold text-red-600">Grand Prix d'Hiver</h3>
+                                    <p class="text-gray-400"><i class="fas fa-map-marker-alt mr-2"></i>Circuit de Spa-Francorchamps, Belgique</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-300 mb-4">Une course spectaculaire sur l'un des circuits les plus mythiques d'Europe. Attendez-vous à des conditions extrêmes et à une compétition féroce !</p>
+                            <div class="flex flex-wrap gap-4">
+                                <span class="bg-gray-700 px-4 py-2 rounded-full text-sm"><i class="fas fa-clock mr-2"></i>14h00 - 18h00</span>
+                                <span class="bg-gray-700 px-4 py-2 rounded-full text-sm"><i class="fas fa-users mr-2"></i>32 Pilotes</span>
+                                <span class="bg-red-600 px-4 py-2 rounded-full text-sm font-bold"><i class="fas fa-ticket-alt mr-2"></i>Inscription ouverte</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Événement 2 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border border-red-600/30 hover:border-red-600 transition-all transform hover:scale-105">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <img src="https://sspark.genspark.ai/cfimages?u1=npHkh8l1I1GZzdzp4bb1gCy3kVj2ewofTP1yN3%2BjaJkUDHni6kEbjGi80fuITV%2BjP%2FB1Sh5HIcVkqnS42mtt&u2=aivsGHQ9%2Ff5rzpaY&width=2560" alt="Event 2" class="w-full h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-8">
+                            <div class="flex items-center space-x-4 mb-4">
+                                <div class="bg-red-600 px-4 py-2 rounded-lg">
+                                    <div class="text-2xl font-bold">22</div>
+                                    <div class="text-sm">DÉC</div>
+                                </div>
+                                <div>
+                                    <h3 class="text-3xl font-bold text-red-600">Challenge de Vitesse</h3>
+                                    <p class="text-gray-400"><i class="fas fa-map-marker-alt mr-2"></i>Circuit Paul Ricard, France</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-300 mb-4">Venez tester vos limites sur le légendaire circuit français. Une journée dédiée à la pure performance et au chronomètre.</p>
+                            <div class="flex flex-wrap gap-4">
+                                <span class="bg-gray-700 px-4 py-2 rounded-full text-sm"><i class="fas fa-clock mr-2"></i>10h00 - 17h00</span>
+                                <span class="bg-gray-700 px-4 py-2 rounded-full text-sm"><i class="fas fa-users mr-2"></i>24 Pilotes</span>
+                                <span class="bg-red-600 px-4 py-2 rounded-full text-sm font-bold"><i class="fas fa-ticket-alt mr-2"></i>Inscription ouverte</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Événement 3 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border border-red-600/30 hover:border-red-600 transition-all transform hover:scale-105">
+                    <div class="md:flex">
+                        <div class="md:w-1/3">
+                            <img src="https://sspark.genspark.ai/cfimages?u1=RbA%2F67j%2FFbXWUSXDzL%2FLTiYkiQFcn%2BdMkIy%2F%2BG2Br6XvMVp8cblZZJfl0NSjVpAZWr8m4JN5g2J0oixFFvfrs44UX3JjU1FAroJEPGIgKHpCPbwnH2vzUIaYC3wcrzqOv7MKs1QW&u2=k3g83%2FgET5VJJizo&width=2560" alt="Event 3" class="w-full h-full object-cover">
+                        </div>
+                        <div class="md:w-2/3 p-8">
+                            <div class="flex items-center space-x-4 mb-4">
+                                <div class="bg-red-600 px-4 py-2 rounded-lg">
+                                    <div class="text-2xl font-bold">05</div>
+                                    <div class="text-sm">JAN</div>
+                                </div>
+                                <div>
+                                    <h3 class="text-3xl font-bold text-red-600">Endurance 6 Heures</h3>
+                                    <p class="text-gray-400"><i class="fas fa-map-marker-alt mr-2"></i>Nürburgring, Allemagne</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-300 mb-4">L'épreuve ultime d'endurance ! Six heures de course non-stop sur le mythique circuit allemand. Seuls les meilleurs survivront.</p>
+                            <div class="flex flex-wrap gap-4">
+                                <span class="bg-gray-700 px-4 py-2 rounded-full text-sm"><i class="fas fa-clock mr-2"></i>09h00 - 15h00</span>
+                                <span class="bg-gray-700 px-4 py-2 rounded-full text-sm"><i class="fas fa-users mr-2"></i>40 Pilotes</span>
+                                <span class="bg-yellow-600 px-4 py-2 rounded-full text-sm font-bold"><i class="fas fa-hourglass-half mr-2"></i>Places limitées</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pilotes Section -->
+    <section id="pilotes" class="py-20 bg-black">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-russo mb-4">
+                    <span class="text-red-600">NOS</span> PILOTES
+                </h2>
+                <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-400">Les champions qui font la fierté de notre club</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Pilote 1 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border border-red-600/30 hover:border-red-600 transition-all transform hover:scale-105 group">
+                    <div class="relative overflow-hidden">
+                        <div class="bg-gradient-to-br from-red-600 to-red-800 h-48 flex items-center justify-center">
+                            <i class="fas fa-user text-6xl text-white/50"></i>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-red-600 px-3 py-1 rounded-full text-sm font-bold">
+                            #01
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Alexandre Durand</h3>
+                        <p class="text-red-600 mb-3"><i class="fas fa-trophy mr-2"></i>Champion 2024</p>
+                        <div class="space-y-2 text-sm text-gray-400">
+                            <p><i class="fas fa-flag-checkered mr-2"></i>32 Victoires</p>
+                            <p><i class="fas fa-medal mr-2"></i>67 Podiums</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pilote 2 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border border-red-600/30 hover:border-red-600 transition-all transform hover:scale-105 group">
+                    <div class="relative overflow-hidden">
+                        <div class="bg-gradient-to-br from-gray-700 to-gray-900 h-48 flex items-center justify-center">
+                            <i class="fas fa-user text-6xl text-white/50"></i>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-gray-600 px-3 py-1 rounded-full text-sm font-bold">
+                            #02
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Sophie Martin</h3>
+                        <p class="text-gray-400 mb-3"><i class="fas fa-medal mr-2"></i>Vice-Championne 2024</p>
+                        <div class="space-y-2 text-sm text-gray-400">
+                            <p><i class="fas fa-flag-checkered mr-2"></i>28 Victoires</p>
+                            <p><i class="fas fa-medal mr-2"></i>54 Podiums</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pilote 3 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border border-red-600/30 hover:border-red-600 transition-all transform hover:scale-105 group">
+                    <div class="relative overflow-hidden">
+                        <div class="bg-gradient-to-br from-orange-700 to-orange-900 h-48 flex items-center justify-center">
+                            <i class="fas fa-user text-6xl text-white/50"></i>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-orange-600 px-3 py-1 rounded-full text-sm font-bold">
+                            #03
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Lucas Bernard</h3>
+                        <p class="text-gray-400 mb-3"><i class="fas fa-medal mr-2"></i>3ème au classement</p>
+                        <div class="space-y-2 text-sm text-gray-400">
+                            <p><i class="fas fa-flag-checkered mr-2"></i>19 Victoires</p>
+                            <p><i class="fas fa-medal mr-2"></i>41 Podiums</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pilote 4 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border border-red-600/30 hover:border-red-600 transition-all transform hover:scale-105 group">
+                    <div class="relative overflow-hidden">
+                        <div class="bg-gradient-to-br from-blue-700 to-blue-900 h-48 flex items-center justify-center">
+                            <i class="fas fa-user text-6xl text-white/50"></i>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-blue-600 px-3 py-1 rounded-full text-sm font-bold">
+                            #12
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Emma Rousseau</h3>
+                        <p class="text-gray-400 mb-3"><i class="fas fa-star mr-2"></i>Espoir de l'année</p>
+                        <div class="space-y-2 text-sm text-gray-400">
+                            <p><i class="fas fa-flag-checkered mr-2"></i>12 Victoires</p>
+                            <p><i class="fas fa-medal mr-2"></i>28 Podiums</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-b from-gray-900 to-black">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-russo mb-4">
+                    <span class="text-red-600">CONTACTEZ</span>-NOUS
+                </h2>
+                <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-400">Rejoignez l'aventure Speed Racing Club</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Formulaire -->
+                <div class="bg-gray-800 p-8 rounded-lg border border-red-600/30">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Nom Complet</label>
+                            <input type="text" name="name" required class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:border-red-600 transition-colors">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Email</label>
+                            <input type="email" name="email" required class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:border-red-600 transition-colors">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Téléphone</label>
+                            <input type="tel" name="phone" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:border-red-600 transition-colors">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Type de demande</label>
+                            <select name="type" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:border-red-600 transition-colors">
+                                <option>Adhésion au club</option>
+                                <option>Inscription à un événement</option>
+                                <option>Partenariat</option>
+                                <option>Autre</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Message</label>
+                            <textarea name="message" rows="4" required class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:border-red-600 transition-colors"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-4 rounded-lg transition-all transform hover:scale-105">
+                            <i class="fas fa-paper-plane mr-2"></i>ENVOYER LE MESSAGE
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Informations -->
+                <div class="space-y-8">
+                    <div class="bg-gray-800 p-6 rounded-lg border border-red-600/30">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-red-600 p-4 rounded-lg">
+                                <i class="fas fa-map-marker-alt text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-xl mb-2">Adresse</h3>
+                                <p class="text-gray-400">123 Avenue de la Course<br>75001 Paris, France</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg border border-red-600/30">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-red-600 p-4 rounded-lg">
+                                <i class="fas fa-phone text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-xl mb-2">Téléphone</h3>
+                                <p class="text-gray-400">+33 1 23 45 67 89<br>Lun-Ven: 9h-18h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg border border-red-600/30">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-red-600 p-4 rounded-lg">
+                                <i class="fas fa-envelope text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-xl mb-2">Email</h3>
+                                <p class="text-gray-400">contact@speedracingclub.fr<br>info@speedracingclub.fr</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg border border-red-600/30">
+                        <h3 class="font-bold text-xl mb-4">Suivez-nous</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-red-600 hover:bg-red-700 p-3 rounded-lg transition-all transform hover:scale-110">
+                                <i class="fab fa-facebook-f text-xl"></i>
+                            </a>
+                            <a href="#" class="bg-red-600 hover:bg-red-700 p-3 rounded-lg transition-all transform hover:scale-110">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </a>
+                            <a href="#" class="bg-red-600 hover:bg-red-700 p-3 rounded-lg transition-all transform hover:scale-110">
+                                <i class="fab fa-twitter text-xl"></i>
+                            </a>
+                            <a href="#" class="bg-red-600 hover:bg-red-700 p-3 rounded-lg transition-all transform hover:scale-110">
+                                <i class="fab fa-youtube text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-red-600/30 py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                    <div class="bg-red-600 p-2 rounded-lg">
+                        <i class="fas fa-flag-checkered text-xl"></i>
+                    </div>
+                    <span class="font-russo text-xl text-red-600">SPEED RACING CLUB</span>
+                </div>
+                <p class="text-gray-400">© 2024 Speed Racing Club. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
